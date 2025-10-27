@@ -18,9 +18,8 @@ public class NatureModTab {
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> THRIVING_BLOCKS_NATURES_SPIRIT_GROUP = CREATIVE_MODE_TABS.register("thrivingblocksnaturespirit", () -> CreativeModeTab.builder()
             .title(Component.translatable("itemgroup.thrivingblocksnaturespirit"))
             .withTabsBefore(ThrivingBlocksMod.THRIVING_BLOCKS_MISC_GROUP.getId())
-            .icon(() -> ModBlocks.ALERT_BLOCK_ITEM.get().getDefaultInstance())
+            .icon(() -> NaturesSpiritModBlocks.GRASSY_SANDY_SOIL_BLOCK_ITEM.get().getDefaultInstance())
             .displayItems((parameters, output) -> {
-                output.accept(ModBlocks.AZURE_DIMENSIONAL_STONE_BLOCK_ITEM.get());
                output.accept(NaturesSpiritModBlocks.COBBLED_PINK_SANDSTONE_ITEM.get());
                output.accept(NaturesSpiritModBlocks.COBBLED_CHERT_BLOCK_ITEM.get());
                output.accept(NaturesSpiritModBlocks.NATURAL_TRAVERTINE_BLOCK_ITEM.get());

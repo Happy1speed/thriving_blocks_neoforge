@@ -280,76 +280,76 @@ public class ThrivingBlocksMod {
         //Idk if this works.
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.OLD_GROWTH_FERN.getId(), ModBlocks.OLD_GROWTH_FERN
+                    ModBlocks.OLD_GROWTH_FERN.getId(), ModBlocks.POTTED_OLD_GROWTH_FERN
             );
         });
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.OLD_GROWTH_GRASS.getId(), ModBlocks.OLD_GROWTH_GRASS
-            );
-        });
-
-        event.enqueueWork(() -> {
-            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.TINY_SHARP_GRASS.getId(), ModBlocks.TINY_SHARP_GRASS
-            );
-        });
-        event.enqueueWork(() -> {
-            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.SMALL_SHARP_GRASS.getId(), ModBlocks.SMALL_SHARP_GRASS
-            );
-        });
-        event.enqueueWork(() -> {
-            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ResourceLocation.withDefaultNamespace("short_grass"), () -> Blocks.SHORT_GRASS
+                    ModBlocks.OLD_GROWTH_GRASS.getId(), ModBlocks.POTTED_OLD_GROWTH_GRASS
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ResourceLocation.withDefaultNamespace("redstone_torch"), () -> Blocks.REDSTONE_TORCH
+                    ModBlocks.TINY_SHARP_GRASS.getId(), ModBlocks.POTTED_TINY_SHARP_GRASS
+            );
+        });
+        event.enqueueWork(() -> {
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
+                    ModBlocks.SMALL_SHARP_GRASS.getId(), ModBlocks.POTTED_SMALL_SHARP_GRASS
+            );
+        });
+        event.enqueueWork(() -> {
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
+                    ResourceLocation.withDefaultNamespace("short_grass"), ModBlocks.POTTED_SHORT_GRASS
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ResourceLocation.withDefaultNamespace("torch"), () -> Blocks.TORCH
+                    ResourceLocation.withDefaultNamespace("redstone_torch"), ModBlocks.POTTED_REDSTONE_TORCH
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ResourceLocation.withDefaultNamespace("soul_torch"), () -> Blocks.SOUL_TORCH
+                    ResourceLocation.withDefaultNamespace("torch"), ModBlocks.POTTED_TORCH
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.BUSH_FERN.getId(), ModBlocks.BUSH_FERN
+                    ResourceLocation.withDefaultNamespace("soul_torch"), ModBlocks.POTTED_SOUL_TORCH
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ResourceLocation.withDefaultNamespace("small_dripleaf"), () -> Blocks.SMALL_DRIPLEAF
+                    ModBlocks.BUSH_FERN.getId(), ModBlocks.POTTED_BUSH_FERN
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.OLD_DEAD_BUSH_BLOCK.getId(), ModBlocks.OLD_DEAD_BUSH_BLOCK
+                    ResourceLocation.withDefaultNamespace("small_dripleaf"), ModBlocks.POTTED_SMALL_DRIPLEAF
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.MUDDY_DEAD_BUSH_BLOCK.getId(), ModBlocks.MUDDY_DEAD_BUSH_BLOCK
+                    ModBlocks.OLD_DEAD_BUSH_BLOCK.getId(), ModBlocks.POTTED_OLD_DEAD_BUSH
             );
         });
 
         event.enqueueWork(() -> {
             ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
-                    ModBlocks.SHORT_SMALL_DRIPLEAF.getId(), ModBlocks.SHORT_SMALL_DRIPLEAF
+                    ModBlocks.MUDDY_DEAD_BUSH_BLOCK.getId(), ModBlocks.POTTED_MUDDY_DEAD_BUSH
+            );
+        });
+
+        event.enqueueWork(() -> {
+            ((FlowerPotBlock) Blocks.FLOWER_POT).addPlant(
+                    ModBlocks.SHORT_SMALL_DRIPLEAF.getId(), ModBlocks.POTTED_SHORT_SMALL_DRIPLEAF
             );
         });
 

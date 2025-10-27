@@ -207,11 +207,20 @@ public class ModBlocks {
             ));
     public static final DeferredItem<BlockItem> OLD_GROWTH_FERN_ITEM = ITEMS.registerSimpleBlockItem("old_growth_fern", OLD_GROWTH_FERN);
 
+    public static final DeferredBlock<Block> POTTED_OLD_GROWTH_FERN = BLOCKS.register("potted_old_growth_fern",
+            name -> new FlowerPotBlock(OLD_GROWTH_FERN.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
+
+
     public static final DeferredBlock<Block> OLD_GROWTH_GRASS = BLOCKS.register("old_growth_grass",
             name -> new OldGrowthFernBlock(
                     BlockBehaviour.Properties.ofFullCopy(SHORT_GRASS).replaceable().noCollission().instabreak().sound(SoundType.GRASS).offsetType(BlockBehaviour.OffsetType.XZ).ignitedByLava().pushReaction(PushReaction.DESTROY)
             ));
+
     public static final DeferredItem<BlockItem> OLD_GROWTH_GRASS_ITEM = ITEMS.registerSimpleBlockItem("old_growth_grass", OLD_GROWTH_GRASS);
+
+    public static final DeferredBlock<Block> POTTED_OLD_GROWTH_GRASS = BLOCKS.register("potted_old_growth_grass",
+            name -> new FlowerPotBlock(OLD_GROWTH_GRASS.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> TINY_SHARP_GRASS = BLOCKS.register("tiny_sharp_grass",
             name -> new SmallerGrassBlock(
@@ -219,11 +228,17 @@ public class ModBlocks {
             ));
     public static final DeferredItem<BlockItem> TINY_SHARP_GRASS_ITEM = ITEMS.registerSimpleBlockItem("tiny_sharp_grass", TINY_SHARP_GRASS);
 
+    public static final DeferredBlock<Block> POTTED_TINY_SHARP_GRASS = BLOCKS.register("potted_tiny_sharp_grass",
+            name -> new FlowerPotBlock(TINY_SHARP_GRASS.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
     public static final DeferredBlock<Block> SMALL_SHARP_GRASS = BLOCKS.register("small_sharp_grass",
             name -> new SmallerGrassBlock(
                     BlockBehaviour.Properties.ofFullCopy(SHORT_GRASS).replaceable().noCollission().instabreak().sound(SoundType.GRASS).offsetType(BlockBehaviour.OffsetType.XZ).ignitedByLava().pushReaction(PushReaction.DESTROY)
             ));
     public static final DeferredItem<BlockItem> SMALL_SHARP_GRASS_ITEM = ITEMS.registerSimpleBlockItem("small_sharp_grass", SMALL_SHARP_GRASS);
+
+    public static final DeferredBlock<Block> POTTED_SMALL_SHARP_GRASS = BLOCKS.register("potted_small_sharp_grass",
+            name -> new FlowerPotBlock(SMALL_SHARP_GRASS.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> DYNAMIC_MOSSY_COBBLESTONE_BLOCK = BLOCKS.registerSimpleBlock("dynamic_mossy_cobblestone_block", BlockBehaviour.Properties.ofFullCopy(STONE));
     public static final DeferredItem<BlockItem> DYNAMIC_MOSSY_COBBLESTONE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("dynamic_mossy_cobblestone_block", DYNAMIC_MOSSY_COBBLESTONE_BLOCK);
@@ -668,6 +683,9 @@ public class ModBlocks {
             ));
     public static final DeferredItem<BlockItem> BUSH_FERN_ITEM = ITEMS.registerSimpleBlockItem("bush_fern", BUSH_FERN);
 
+    public static final DeferredBlock<Block> POTTED_BUSH_FERN = BLOCKS.register("potted_bush_fern",
+            name -> new FlowerPotBlock(BUSH_FERN.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
     public static final DeferredBlock<Block> NEAT_BUSH_FERN = BLOCKS.register("neat_bush_fern",
             name -> new OldGrowthFernBlock(
                     BlockBehaviour.Properties.ofFullCopy(FERN).replaceable().noCollission().instabreak().sound(SoundType.GRASS).offsetType(BlockBehaviour.OffsetType.XYZ).ignitedByLava().pushReaction(PushReaction.DESTROY).offsetType(BlockBehaviour.OffsetType.NONE)
@@ -694,6 +712,9 @@ public class ModBlocks {
                     BlockBehaviour.Properties.ofFullCopy(DEAD_BUSH)
             ));
     public static final DeferredItem<BlockItem> OLD_DEAD_BUSH_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("old_dead_bush", OLD_DEAD_BUSH_BLOCK);
+
+    public static final DeferredBlock<Block> POTTED_OLD_DEAD_BUSH = BLOCKS.register("potted_old_dead_bush",
+            name -> new FlowerPotBlock(OLD_DEAD_BUSH_BLOCK.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> ROUGH_STONE = BLOCKS.registerSimpleBlock("rough_stone", BlockBehaviour.Properties.ofFullCopy(STONE));
     public static final DeferredItem<BlockItem> ROUGH_STONE_ITEM = ITEMS.registerSimpleBlockItem("rough_stone", ROUGH_STONE);
@@ -786,6 +807,9 @@ public class ModBlocks {
             ));
     public static final DeferredItem<BlockItem> SHORT_SMALL_DRIPLEAF_ITEM = ITEMS.registerSimpleBlockItem("short_small_dripleaf", SHORT_SMALL_DRIPLEAF);
 
+    public static final DeferredBlock<Block> POTTED_SHORT_SMALL_DRIPLEAF = BLOCKS.register("potted_short_small_dripleaf",
+            name -> new FlowerPotBlock(SHORT_SMALL_DRIPLEAF.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
     public static final DeferredBlock<Block> NEAT_SHORT_SMALL_DRIPLEAF = BLOCKS.register("neat_short_small_dripleaf",
             name -> new ShortSmallDripleafBlock(
                     BlockBehaviour.Properties.ofFullCopy(SMALL_DRIPLEAF).instabreak().pushReaction(PushReaction.DESTROY).noCollission().offsetType(BlockBehaviour.OffsetType.NONE)
@@ -827,6 +851,9 @@ public class ModBlocks {
                     BlockBehaviour.Properties.ofFullCopy(DEAD_BUSH)
             ));
     public static final DeferredItem<BlockItem> MUDDY_DEAD_BUSH_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("muddy_dead_bush", MUDDY_DEAD_BUSH_BLOCK);
+
+    public static final DeferredBlock<Block> POTTED_MUDDY_DEAD_BUSH = BLOCKS.register("potted_muddy_dead_bush",
+            name -> new FlowerPotBlock(MUDDY_DEAD_BUSH_BLOCK.get(), BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
 
     public static final DeferredBlock<Block> DEAD_DRIPLEAF_VINE_BLOCK = BLOCKS.register("dead_dripleaf_vine",
             name -> new DripleafVineBlock(
@@ -927,6 +954,25 @@ public class ModBlocks {
             ));
     public static final DeferredItem<BlockItem> PHANTOM_CUBE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("phantom_cube", PHANTOM_CUBE_BLOCK);
 
+
+    public static final DeferredBlock<Block> POTTED_SHORT_GRASS = BLOCKS.register("potted_grass",
+            name -> new FlowerPotBlock(SHORT_GRASS, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
+    public static final DeferredBlock<Block> POTTED_REDSTONE_TORCH = BLOCKS.register("potted_redstone_torch",
+            name -> new FlowerPotBlock(REDSTONE_TORCH, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).lightLevel(light -> 6)));
+
+    public static final DeferredBlock<Block> POTTED_TORCH = BLOCKS.register("potted_torch",
+            name -> new FlowerPotBlock(TORCH, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).lightLevel(light -> 12)));
+
+    public static final DeferredBlock<Block> POTTED_SOUL_TORCH = BLOCKS.register("potted_soul_torch",
+            name -> new FlowerPotBlock(SOUL_TORCH, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY).lightLevel(light -> 9)));
+
+    public static final DeferredBlock<Block> POTTED_SMALL_DRIPLEAF = BLOCKS.register("potted_small_dripleaf",
+            name -> new FlowerPotBlock(SMALL_DRIPLEAF, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY)));
+
+    private static Block flowerPot(Block potted) {
+        return new FlowerPotBlock(potted, BlockBehaviour.Properties.of().instabreak().noOcclusion().pushReaction(PushReaction.DESTROY));
+    }
 
     public static void registerModBlocks() {
         ThrivingBlocksMod.LOGGER.info("Registering ModBlocks for " + MODID);

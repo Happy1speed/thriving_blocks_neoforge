@@ -11,6 +11,7 @@ import net.minecraft.world.level.GrassColor;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
+import net.neoforged.fml.ModList;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
@@ -122,6 +123,19 @@ public class ThrivingBlocksClient {
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.RAGGED_GRASS_VINES_BLOCK.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.GRASSY_DYNAMIC_MOSS_BLOCK.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.PHANTOM_CUBE_BLOCK.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_SHORT_GRASS.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_OLD_GROWTH_FERN.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_OLD_GROWTH_GRASS.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_TINY_SHARP_GRASS.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_SMALL_SHARP_GRASS.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_BUSH_FERN.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_SMALL_DRIPLEAF.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_SHORT_SMALL_DRIPLEAF.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_TORCH.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_REDSTONE_TORCH.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_SOUL_TORCH.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_OLD_DEAD_BUSH.get(), RenderType.cutout());
+        ItemBlockRenderTypes.setRenderLayer(ModBlocks.POTTED_MUDDY_DEAD_BUSH.get(), RenderType.cutout());
 
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.GLASS_LAYER_CLEAR.get(), RenderType.cutout());
         ItemBlockRenderTypes.setRenderLayer(ModBlocks.BLACK_GLASS_LAYER_CLEAR.get(), RenderType.cutout());
@@ -547,6 +561,96 @@ public class ThrivingBlocksClient {
             }
             return FoliageColor.getDefaultColor();
         }, ModBlocks.OLD_OAK_LEAVES.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_OLD_GROWTH_FERN.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_OLD_GROWTH_GRASS.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_SHORT_GRASS.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_BUSH_FERN.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_SMALL_SHARP_GRASS.get());
+
+        event.register((state, world, pos, tintIndex) -> {
+            if (world != null && pos != null) {
+                return BiomeColors.getAverageFoliageColor(world, pos);
+            }
+            return FoliageColor.getDefaultColor();
+        }, ModBlocks.POTTED_TINY_SHARP_GRASS.get());
+
+        //Natures spirit Compat
+        if (ModList.get().isLoaded("natures_spirit")) {
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageGrassColor(world, pos);
+                }
+                return GrassColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.GRASSY_CHERT_BLOCK.get());
+
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageGrassColor(world, pos);
+                }
+                return GrassColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.GRASSY_SANDY_SOIL_BLOCK.get());
+
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageGrassColor(world, pos);
+                }
+                return GrassColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.GRASSY_PINK_SAND_BLOCK.get());
+
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageGrassColor(world, pos);
+                }
+                return GrassColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.GRASSY_PINK_SANDSTONE_BLOCK.get());
+
+
+
+            //Foliage
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageFoliageColor(world, pos);
+                }
+                return FoliageColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.NEAT_LUSH_FERN.get());
+
+            event.register((state, world, pos, tintIndex) -> {
+                if (world != null && pos != null) {
+                    return BiomeColors.getAverageFoliageColor(world, pos);
+                }
+                return FoliageColor.getDefaultColor();
+            }, NaturesSpiritModBlocks.NEAT_LARGE_LUSH_FERN.get());
+        }
     }
 
     @SubscribeEvent
@@ -603,5 +707,17 @@ public class ThrivingBlocksClient {
         event.register((stack, tintIndex) -> FoliageColor.getDefaultColor(), ModBlocks.OLD_SPRUCE_LEAVES_ITEM.get());
         event.register((stack, tintIndex) -> FoliageColor.getDefaultColor(), ModBlocks.FLOWERING_JUNGLE_LEAVES_ITEM.get());
         event.register((stack, tintIndex) -> FoliageColor.getDefaultColor(), ModBlocks.OLD_OAK_LEAVES_ITEM.get());
+
+        //Natures spirit compat
+        if (ModList.get().isLoaded("natures_spirit")) {
+            event.register((stack, tintIndex) -> GrassColor.getDefaultColor(), NaturesSpiritModBlocks.GRASSY_CHERT_BLOCK_ITEM.get());
+            event.register((stack, tintIndex) -> GrassColor.getDefaultColor(), NaturesSpiritModBlocks.GRASSY_SANDY_SOIL_BLOCK.get());
+            event.register((stack, tintIndex) -> GrassColor.getDefaultColor(), NaturesSpiritModBlocks.GRASSY_PINK_SAND_BLOCK.get());
+            event.register((stack, tintIndex) -> GrassColor.getDefaultColor(), NaturesSpiritModBlocks.GRASSY_PINK_SANDSTONE_BLOCK.get());
+
+            //Foliage
+            event.register((stack, tintIndex) -> FoliageColor.getDefaultColor(), NaturesSpiritModBlocks.NEAT_LARGE_LUSH_FERN_ITEM.get());
+            event.register((stack, tintIndex) -> FoliageColor.getDefaultColor(), NaturesSpiritModBlocks.NEAT_LUSH_FERN_ITEM.get());
+        }
     }
 }
