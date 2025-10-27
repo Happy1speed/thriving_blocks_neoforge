@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:small_dripleaf"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:short_small_dripleaf"
+  }
+}

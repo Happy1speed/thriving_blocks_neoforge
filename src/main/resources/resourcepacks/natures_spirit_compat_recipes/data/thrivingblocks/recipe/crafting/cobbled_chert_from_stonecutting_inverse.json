@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:cobbled_chert"
+  },
+  "result": {
+    "count": 1,
+    "id": "natures_spirit:chert"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:white_glass_layer_clear"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:white_stained_glass_pane"
+  }
+}

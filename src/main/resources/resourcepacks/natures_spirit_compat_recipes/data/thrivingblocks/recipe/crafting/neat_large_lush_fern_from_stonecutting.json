@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:lush_fern"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:neat_large_lush_fern"
+  }
+}

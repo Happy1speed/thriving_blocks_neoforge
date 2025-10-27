@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:ambient_clock_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:note_block"
+  }
+}

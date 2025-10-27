@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:red_mossy_travertine_bricks_wall"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:red_mossy_travertine_bricks_block"
+  }
+}

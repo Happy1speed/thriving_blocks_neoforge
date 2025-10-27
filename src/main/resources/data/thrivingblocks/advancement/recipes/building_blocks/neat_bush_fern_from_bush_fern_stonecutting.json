@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bush_fern": {
+      "conditions": {
+        "items": [
+          {
+            "items": "thrivingblocks:bush_fern"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "minecraft:neat_bush_fern_from_bush_fern_stonecutting"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bush_fern"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "minecraft:neat_bush_fern_from_bush_fern_stonecutting"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:red_moss_vines"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:vine"
+  }
+}

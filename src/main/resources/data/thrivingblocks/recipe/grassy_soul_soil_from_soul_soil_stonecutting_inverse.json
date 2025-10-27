@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:grassy_soul_soil"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:soul_soil"
+  }
+}

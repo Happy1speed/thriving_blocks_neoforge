@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:pink_sand"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:grassy_pink_sand"
+  }
+}

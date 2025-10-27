@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:old_mossy_stonebricks"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:stone_bricks"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:flowering_jungle_leaves"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:jungle_leaves"
+  }
+}

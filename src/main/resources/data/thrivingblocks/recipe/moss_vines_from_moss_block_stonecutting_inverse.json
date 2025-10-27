@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:moss_vines"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:moss_block"
+  }
+}

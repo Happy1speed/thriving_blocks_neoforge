@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:bamboo_vines"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:bamboo"
+  }
+}

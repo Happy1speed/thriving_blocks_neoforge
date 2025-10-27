@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:chert"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:grassy_chert"
+  }
+}

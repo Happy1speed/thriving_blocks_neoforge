@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:travertine"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:natural_travertine_block"
+  }
+}

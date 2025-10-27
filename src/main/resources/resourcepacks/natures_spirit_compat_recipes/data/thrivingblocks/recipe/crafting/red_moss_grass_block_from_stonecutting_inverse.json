@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:red_moss_grass_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "natures_spirit:red_moss_block"
+  }
+}

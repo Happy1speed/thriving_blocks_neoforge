@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:old_grass_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:grass_block"
+  }
+}

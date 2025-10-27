@@ -1,0 +1,53 @@
+{   "parent": "thrivingblocks:item/centered_lower_block",
+  "textures": {
+    "particle": "#bottom",
+    "ambientocclusion": false,
+    "top": "block/flowering_azalea_top",
+    "side": "block/flowering_azalea_side",
+    "bottom": "block/flowering_azalea_top",
+    "overlay": "minecraft:block/flowering_azalea_side"
+  },
+  "elements": [
+    {   "from": [ -0.01, 0.01, -0.01 ],
+      "to":   [ 16.01, 0.01, 16.01 ],
+      "faces": {
+        "up":  { "uv": [  0,  0, 16, 16 ], "texture": "#bottom" }
+      }
+    },
+    {   "from": [  0, 0.25,  0 ],
+      "to":   [ 16, 0.25, 16 ],
+      "faces": {
+        "down":  { "uv": [  0, 16, 16,  0 ], "texture": "#top" },
+        "up":  { "uv": [  0,  0, 16, 16 ], "texture": "#bottom" }
+      }
+    },
+    {   "from": [-0.01, -16, -0.01],
+      "to": [16.01, 0.03, -0.01],
+      "faces": {
+        "north": { "uv": [ 0, 0, 16, 16 ], "texture": "#overlay", "cullface": "north" },
+        "south": { "uv": [ 16, 0, 0, 16 ], "texture": "#overlay", "cullface": "south" }
+      }
+    },
+    {   "from": [-0.01, -16, 16.01],
+      "to": [16.01, 0.03, 16.01],
+      "faces": {
+        "south": { "uv": [ 0, 0, 16, 16 ], "texture": "#overlay", "cullface": "south" },
+        "north": { "uv": [ 16, 0, 0, 16 ], "texture": "#overlay", "cullface": "north" }
+      }
+    },
+    {   "from": [-0.01, -16, -0.01],
+      "to": [-0.01, 0.03, 16.01],
+      "faces": {
+        "west":  { "uv": [ 0, 0, 16, 16 ], "texture": "#overlay", "cullface": "west" },
+        "east": { "uv": [ 16, 0, 0, 16 ], "texture": "#overlay", "cullface": "east" }
+      }
+    },
+    {   "from": [16.01, -16, -0.01],
+      "to": [16.01, 0.03, 16.01],
+      "faces": {
+        "east":  { "uv": [ 0, 0, 16, 16 ], "texture": "#overlay", "cullface": "east" },
+        "west": { "uv": [ 16, 0, 0, 16 ], "texture": "#overlay", "cullface": "west" }
+      }
+    }
+  ]
+}

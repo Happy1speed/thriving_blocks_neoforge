@@ -1,0 +1,15 @@
+{
+  "values": [
+    "thrivingblocks:grassy_clay",
+    "thrivingblocks:grassy_mud",
+    "minecraft:mud",
+    "minecraft:packed_mud",
+    "minecraft:moss_block",
+    "minecraft:decorated_pot",
+    "thrivingblocks:moss_grass_block",
+    "thrivingblocks:grassy_moss",
+    "thrivingblocks:dynamic_moss_block",
+    "thrivingblocks:grassy_dynamic_moss_block",
+    "thrivingblocks:grassy_packed_mud"
+  ]
+}

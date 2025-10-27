@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:travertine_tiles"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:directional_travertine_tiles"
+  }
+}

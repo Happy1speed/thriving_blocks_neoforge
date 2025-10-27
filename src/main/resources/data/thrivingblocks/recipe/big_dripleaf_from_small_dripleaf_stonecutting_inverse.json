@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:big_dripleaf"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:small_dripleaf"
+  }
+}

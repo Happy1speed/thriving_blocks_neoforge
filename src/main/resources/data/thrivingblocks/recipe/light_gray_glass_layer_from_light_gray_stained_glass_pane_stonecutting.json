@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:light_gray_stained_glass_pane"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:light_gray_glass_layer"
+  }
+}

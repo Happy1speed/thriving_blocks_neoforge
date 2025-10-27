@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:moss_carpet"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:dynamic_flat_moss_carpet"
+  }
+}

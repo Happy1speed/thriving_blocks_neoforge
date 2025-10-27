@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:full_crimson_nylium_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:crimson_nylium"
+  }
+}

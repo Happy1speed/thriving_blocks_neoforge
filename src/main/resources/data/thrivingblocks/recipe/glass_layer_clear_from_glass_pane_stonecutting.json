@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:glass_pane"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:glass_layer_clear"
+  }
+}

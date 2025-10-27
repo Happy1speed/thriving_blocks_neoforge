@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:mangrove_root_clump"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:mangrove_roots"
+  }
+}

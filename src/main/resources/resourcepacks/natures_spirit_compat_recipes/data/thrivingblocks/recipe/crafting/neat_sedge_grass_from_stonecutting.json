@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:sedge_grass"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:neat_sedge_grass"
+  }
+}

@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:mossy_cobblestone"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:red_mossy_cobblestone_block"
+  }
+}

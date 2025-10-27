@@ -1,0 +1,18 @@
+{
+  "replace": false,
+  "values": [
+    "thrivingblocks:pure_sandy_soil_block",
+    "thrivingblocks:rocky_sandy_soil_block",
+    "thrivingblocks:red_moss_grass_block",
+    "thrivingblocks:red_mossy_cobblestone_block",
+    "thrivingblocks:red_mossy_stone_bricks_block",
+    "thrivingblocks:red_mossy_cobbled_travertine_block",
+    "thrivingblocks:red_mossy_travertine_bricks_block",
+    "thrivingblocks:grassy_sandy_soil_block",
+    "thrivingblocks:cobbled_pink_sandstone",
+    "thrivingblocks:cobbled_chert",
+    "thrivingblocks:grassy_pink_sand",
+    "thrivingblocks:grassy_pink_sandstone",
+    "thrivingblocks:grassy_chert"
+  ]
+}

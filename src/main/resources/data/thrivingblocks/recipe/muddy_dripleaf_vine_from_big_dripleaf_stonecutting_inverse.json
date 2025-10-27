@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:muddy_dripleaf_vine"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:big_dripleaf"
+  }
+}

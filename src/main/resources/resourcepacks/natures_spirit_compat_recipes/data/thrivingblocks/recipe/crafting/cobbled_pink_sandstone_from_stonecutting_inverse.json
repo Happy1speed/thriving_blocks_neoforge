@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:cobbled_pink_sandstone"
+  },
+  "result": {
+    "count": 1,
+    "id": "natures_spirit:pink_sandstone"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:flowering_azalea_bush_block"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:flowering_azalea"
+  }
+}

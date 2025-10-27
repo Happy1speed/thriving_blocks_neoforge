@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:sandy_soil"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:pure_sandy_soil_block"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:old_dead_bush"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:dead_bush"
+  }
+}

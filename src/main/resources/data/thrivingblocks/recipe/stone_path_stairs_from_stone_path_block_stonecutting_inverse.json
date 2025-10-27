@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:stone_path_stairs"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:stone_path_block"
+  }
+}

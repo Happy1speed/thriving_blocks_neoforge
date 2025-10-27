@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:neat_flaxen_fern"
+  },
+  "result": {
+    "count": 1,
+    "id": "natures_spirit:flaxen_fern"
+  }
+}

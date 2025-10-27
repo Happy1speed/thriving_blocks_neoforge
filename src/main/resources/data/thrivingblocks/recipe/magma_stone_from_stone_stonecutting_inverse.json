@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "thrivingblocks:magma_stone"
+  },
+  "result": {
+    "count": 1,
+    "id": "minecraft:stone"
+  }
+}

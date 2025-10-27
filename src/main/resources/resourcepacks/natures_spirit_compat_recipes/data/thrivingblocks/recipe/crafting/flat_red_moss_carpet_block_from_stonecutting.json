@@ -1,0 +1,11 @@
+
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "natures_spirit:red_moss_carpet"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:flat_red_moss_carpet"
+  }
+}

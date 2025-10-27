@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "minecraft:oak_leaves"
+  },
+  "result": {
+    "count": 1,
+    "id": "thrivingblocks:old_oak_leaves"
+  }
+}
