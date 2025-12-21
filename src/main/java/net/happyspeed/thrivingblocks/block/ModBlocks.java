@@ -830,7 +830,7 @@ public class ModBlocks {
 
     public static final DeferredBlock<Block> RUSTIC_REDSTONE_LAMP = BLOCKS.register("rustic_redstone_lamp",
             name -> new RedstoneLampBlock(
-                    BlockBehaviour.Properties.ofFullCopy(JUNGLE_LEAVES)
+                    BlockBehaviour.Properties.ofFullCopy(REDSTONE_LAMP)
             ));
     public static final DeferredItem<BlockItem> RUSTIC_REDSTONE_LAMP_ITEM = ITEMS.registerSimpleBlockItem("rustic_redstone_lamp", RUSTIC_REDSTONE_LAMP);
 
