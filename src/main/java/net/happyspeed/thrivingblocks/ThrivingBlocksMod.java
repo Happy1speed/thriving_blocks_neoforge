@@ -260,8 +260,6 @@ public class ThrivingBlocksMod {
 
         CREATIVE_MODE_TABS.register(modEventBus);
 
-
-
         if (NaturesSpiritModLoaded) {
             NaturesSpiritModBlocks.BLOCKS.register(modEventBus);
 

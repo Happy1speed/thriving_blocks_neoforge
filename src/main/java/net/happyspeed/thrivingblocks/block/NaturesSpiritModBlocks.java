@@ -4,7 +4,8 @@ package net.happyspeed.thrivingblocks.block;
 import net.happyspeed.thrivingblocks.ThrivingBlocksMod;
 import net.happyspeed.thrivingblocks.block.custom.*;
 import net.happyspeed.thrivingblocks.sounds.ModSounds;
-import net.minecraft.util.ColorRGBA;
+import net.hibiscus.naturespirit.registration.NSBlocks;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -130,13 +131,19 @@ public class NaturesSpiritModBlocks {
     public static final DeferredItem<BlockItem> RED_MOSSY_STONE_BRICKS_WALL_ITEM = ITEMS.registerSimpleBlockItem("red_mossy_stone_bricks_wall", RED_MOSSY_STONE_BRICKS_WALL);
 
 
-    public static final DeferredBlock<Block> RED_MOSS_GRASS_BLOCK = BLOCKS.registerSimpleBlock("red_moss_grass_block", BlockBehaviour.Properties.ofFullCopy(GRASS_BLOCK));
+    public static final DeferredBlock<Block> RED_MOSS_GRASS_BLOCK = BLOCKS.register("red_moss_grass_block", name -> new SimpleNoSpreadGrassBlockRL(BlockBehaviour.Properties.ofFullCopy(GRASS_BLOCK).randomTicks(), ResourceLocation.fromNamespaceAndPath(
+            "minecraft",
+            "dirt"
+    )));
     public static final DeferredItem<BlockItem> RED_MOSS_GRASS_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("red_moss_grass_block", RED_MOSS_GRASS_BLOCK);
 
     public static final DeferredBlock<Block> COBBLED_CHERT_BLOCK = BLOCKS.registerSimpleBlock("cobbled_chert", BlockBehaviour.Properties.ofFullCopy(STONE));
     public static final DeferredItem<BlockItem> COBBLED_CHERT_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("cobbled_chert", COBBLED_CHERT_BLOCK);
 
-    public static final DeferredBlock<Block> GRASSY_SANDY_SOIL_BLOCK = BLOCKS.registerSimpleBlock("grassy_sandy_soil_block", BlockBehaviour.Properties.ofFullCopy(DIRT).sound(ModSounds.GRASSY_CLAY_SOUND_TYPE));
+    public static final DeferredBlock<Block> GRASSY_SANDY_SOIL_BLOCK = BLOCKS.register("grassy_sandy_soil_block", name -> new SimpleNoSpreadGrassBlockRL(BlockBehaviour.Properties.ofFullCopy(DIRT).sound(ModSounds.GRASSY_CLAY_SOUND_TYPE).randomTicks(), ResourceLocation.fromNamespaceAndPath(
+            "natures_spirit",
+            "sandy_soil"
+    )));
     public static final DeferredItem<BlockItem> GRASSY_SANDY_SOIL_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("grassy_sandy_soil_block", GRASSY_SANDY_SOIL_BLOCK);
 
     public static final DeferredBlock<Block> DIRECTIONAL_TRAVERTINE_TILES = BLOCKS.register("directional_travertine_tiles",
@@ -173,16 +180,22 @@ public class NaturesSpiritModBlocks {
     public static final DeferredItem<BlockItem> NEAT_LARGE_FLAXEN_FERN_ITEM = ITEMS.registerSimpleBlockItem("neat_large_flaxen_fern", NEAT_LARGE_FLAXEN_FERN);
 
     public static final DeferredBlock<Block> GRASSY_PINK_SAND_BLOCK = BLOCKS.register("grassy_pink_sand",
-            name -> new ColoredFallingBlock(
-                    new ColorRGBA(14406560),
-                    BlockBehaviour.Properties.ofFullCopy(SAND).sound(ModSounds.GRASSY_SAND_SOUND_TYPE)
-            ));
+            name -> new SimpleNoSpreadGrassBlockRL(BlockBehaviour.Properties.ofFullCopy(SAND).sound(ModSounds.GRASSY_SAND_SOUND_TYPE).randomTicks(), ResourceLocation.fromNamespaceAndPath(
+                    "natures_spirit",
+                    "pink_sand"
+            )));
     public static final DeferredItem<BlockItem> GRASSY_PINK_SAND_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("grassy_pink_sand",GRASSY_PINK_SAND_BLOCK);
 
-    public static final DeferredBlock<Block> GRASSY_PINK_SANDSTONE_BLOCK = BLOCKS.registerSimpleBlock("grassy_pink_sandstone", BlockBehaviour.Properties.ofFullCopy(SANDSTONE).sound(ModSounds.GRASSY_STONE_SOUND_TYPE));
+    public static final DeferredBlock<Block> GRASSY_PINK_SANDSTONE_BLOCK = BLOCKS.register("grassy_pink_sandstone", name -> new SimpleNoSpreadGrassBlockRL(BlockBehaviour.Properties.ofFullCopy(SANDSTONE).sound(ModSounds.GRASSY_STONE_SOUND_TYPE).randomTicks(), ResourceLocation.fromNamespaceAndPath(
+            "natures_spirit",
+            "pink_sandstone"
+    )));
     public static final DeferredItem<BlockItem> GRASSY_PINK_SANDSTONE_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("grassy_pink_sandstone", GRASSY_PINK_SANDSTONE_BLOCK);
 
-    public static final DeferredBlock<Block> GRASSY_CHERT_BLOCK = BLOCKS.registerSimpleBlock("grassy_chert", BlockBehaviour.Properties.ofFullCopy(STONE).sound(ModSounds.GRASSY_STONE_SOUND_TYPE));
+    public static final DeferredBlock<Block> GRASSY_CHERT_BLOCK = BLOCKS.register("grassy_chert", name -> new SimpleNoSpreadGrassBlockRL(BlockBehaviour.Properties.ofFullCopy(STONE).sound(ModSounds.GRASSY_STONE_SOUND_TYPE).randomTicks(), ResourceLocation.fromNamespaceAndPath(
+            "natures_spirit",
+            "chert"
+    )));
     public static final DeferredItem<BlockItem> GRASSY_CHERT_BLOCK_ITEM = ITEMS.registerSimpleBlockItem("grassy_chert", GRASSY_CHERT_BLOCK);
 
     public static final DeferredBlock<Block> RED_MOSS_VINES_BLOCK = BLOCKS.register("red_moss_vines",
